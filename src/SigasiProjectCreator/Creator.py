@@ -87,11 +87,10 @@ $mappings</com.sigasi.hdt.vhdl.scoping.librarymapping.model:LibraryMappings>
             self.add_mapping("", "not mapped")
 
     def __str__(self):
+        """TODO: Implement this function"""
         mappings = ""
-        for (path, library) in sorted(self.__entries.items()):
-            mappings += self.__MAPPING_TEMPLATE.substitute(
-                    path=path,
-                    library=library)
+        for path, library in self.__entries.items():
+            mappings += self.__MAPPING_TEMPLATE.substitute(path=path, library=library)
         return self.__LIBRARIES_TEMPLATE.substitute(mappings=mappings)
 
     def add_mapping(self, path, library):
