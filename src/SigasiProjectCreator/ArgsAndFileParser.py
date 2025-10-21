@@ -12,7 +12,6 @@ class ArgsAndFileParser:
         self.parser = OptionParser(usage=usage)
 
     def parse_args(self, args_len, optional_dir=False):
-        (options, args) = self.parser.parse_args()
 
         if len(args) < args_len:
             self.parser.error("incorrect number of arguments")
